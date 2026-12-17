@@ -1,4 +1,4 @@
-distance = int(input("what distance is for the Nasa space misson: "))
+distance = int(await input("what distance is for the Nasa space misson: "))
 def calculate_fuel(distance):
     return (distance * 500)
 
@@ -6,8 +6,8 @@ total_fuel = calculate_fuel(distance)
 print("the fuel that the rocket will need ", total_fuel , "gallons")
 
 
-astornots = int(input("astornots are there?: "))
-days = int(input("how many days are there?: "))
+astornots = int(await input("astornots are there?: "))
+days = int(await input("how many days are there?: "))
 def calculate_food(astornots,days):
     return (astornots * days * 3)
 caculator_food = calculate_food(astornots,days)
