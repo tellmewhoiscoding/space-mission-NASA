@@ -15,7 +15,7 @@ caculator_food = calculate_food(astronauts,days)
 print(caculator_food, "total meals needed for ", astronauts , "astornots for" , days , "days")
 
 def show():
-    if total_fuel >= total_rocket_fuel_capacity:
+    if total_fuel > total_rocket_fuel_capacity:
         print("too much distance,the rocket has 100000 capacity or I will kick you off a clif and fire you")
     else:
         print("you are good to fly")
