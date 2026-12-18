@@ -1,4 +1,5 @@
 total_rocket_fuel_capacity = 100000
+
 distance = int(await input("what distance (in million mile) is for the NASA space misson travelling? : "))
 def calculate_fuel(distance):
     return (distance * 500)
@@ -11,6 +12,7 @@ astronauts = int(await input("How many astornauts are there?: "))
 days = int(await input("How many days are there?: "))
 def calculate_food(astronauts,days):
     return (astronauts * days * 3)
+
 caculator_food = calculate_food(astronauts,days)
 #print(caculator_food, "total meals needed for ", astronauts , "astornots for" , days , "days\n")
 
@@ -28,5 +30,4 @@ def show():
         print("blast off and never come back")
         print("they will go to Jupiter")
 
-print("\n")
 show()
