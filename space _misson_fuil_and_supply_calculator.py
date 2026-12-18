@@ -12,7 +12,7 @@ days = int(await input("How many days are there?: "))
 def calculate_food(astronauts,days):
     return (astronauts * days * 3)
 caculator_food = calculate_food(astronauts,days)
-print(caculator_food, "total meals needed for ", astronauts , "astornots for" , days , "days")
+print(caculator_food, "total meals needed for ", astronauts , "astornots for" , days , "days\n")
 
 def show():
     if total_fuel > total_rocket_fuel_capacity:
