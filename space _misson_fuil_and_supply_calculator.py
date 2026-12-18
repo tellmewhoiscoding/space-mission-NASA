@@ -1,4 +1,4 @@
-distance = int(await input("what distance (in million mile) is for the NASA space misson travelling? : "))
+distance = int(await input("what distance (in million miles) is for the NASA space misson travelling? : "))
 def calculate_fuel(distance):
     return (distance * 500)
 
