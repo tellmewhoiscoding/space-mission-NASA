@@ -4,7 +4,7 @@ def calculate_fuel(distance):
     return (distance * 500)
 
 total_fuel = calculate_fuel(distance)
-print("the fuel that the rocket will need ", total_fuel , "gallons")
+#print("the fuel that the rocket will need ", total_fuel , "gallons")
 
 
 astronauts = int(await input("How many astornauts are there?: "))
@@ -12,7 +12,7 @@ days = int(await input("How many days are there?: "))
 def calculate_food(astronauts,days):
     return (astronauts * days * 3)
 caculator_food = calculate_food(astronauts,days)
-print(caculator_food, "total meals needed for ", astronauts , "astornots for" , days , "days\n")
+#print(caculator_food, "total meals needed for ", astronauts , "astornots for" , days , "days\n")
 
 def show():
     if total_fuel > total_rocket_fuel_capacity:
@@ -26,7 +26,7 @@ def show():
         print("2")
         print("1")
         print("blast off and never come back")
-        print("they will go to Juiper")
+        print("they will go to Jupiter")
 
 print("\n")
 show()
